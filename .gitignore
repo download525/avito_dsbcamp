@@ -1,0 +1,24 @@
+venv/
+.venv/
+.cache/
+.kernels/
+__pycache__/
+.ipynb_checkpoints/
+data/
+artifacts*/
+*.log
+*.pt
+*.tmp
+answer_*.csv
+answer.csv
+reports/
+
+# Earlier versions and unselected experiments stay local.
+handwritten_solution.ipynb
+notebook_source.py
+prepare_v2.py
+refine_boundaries.py
+ensemble_candidates.py
+export_candidates.py
+train_candidate_ranker.py
+tz.txt
